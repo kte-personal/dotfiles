@@ -5,3 +5,4 @@ require('core.keymaps')
 require('core.options')
 
 require('plugins.plugins')
+require('plugins.lsp')
